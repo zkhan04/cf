@@ -1,8 +1,18 @@
+CXX = g++
 
-hi:
-	echo "hi"
+CXXFLAGS = -Wall -Wextra -pedantic -std=c++23 -O2
 
-%: %.cpp
-	g++ $@.cpp -std=c++23 -o $@
+SRC = x.cpp
 
+TARGET = x
 
+all: $(TARGET)
+
+$(TARGET): $(SRC)
+	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
+
+clean:
+	rm -f $(TARGET)
+
+cleanall:
+	find . -type f ! \( -name "*.cpp" -o -name "Makefile" \) -delete
