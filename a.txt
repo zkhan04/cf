@@ -1,0 +1,1001 @@
+
+1076a:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+00000001000004e8 <__Z5solvev>:
+1000004e8: d100c3ff    	sub	sp, sp, #0x30
+1000004ec: a9027bfd    	stp	x29, x30, [sp, #0x20]
+1000004f0: 910083fd    	add	x29, sp, #0x20
+1000004f4: 90000020    	adrp	x0, 0x100004000 <_strlen+0x100004000>
+1000004f8: f9402400    	ldr	x0, [x0, #0x48]
+1000004fc: d10013a1    	sub	x1, x29, #0x4
+100000500: 94000359    	bl	0x100001264 <_strlen+0x100001264>
+100000504: d10023a1    	sub	x1, x29, #0x8
+100000508: 94000357    	bl	0x100001264 <_strlen+0x100001264>
+10000050c: d10033a1    	sub	x1, x29, #0xc
+100000510: 94000355    	bl	0x100001264 <_strlen+0x100001264>
+100000514: b90013ff    	str	wzr, [sp, #0x10]
+100000518: b9000fff    	str	wzr, [sp, #0xc]
+10000051c: 14000001    	b	0x100000520 <__Z5solvev+0x38>
+100000520: b9400fe8    	ldr	w8, [sp, #0xc]
+100000524: b85fc3a9    	ldur	w9, [x29, #-0x4]
+100000528: 6b090108    	subs	w8, w8, w9
+10000052c: 540001ea    	b.ge	0x100000568 <__Z5solvev+0x80>
+100000530: 14000001    	b	0x100000534 <__Z5solvev+0x4c>
+100000534: 90000020    	adrp	x0, 0x100004000 <_strlen+0x100004000>
+100000538: f9402400    	ldr	x0, [x0, #0x48]
+10000053c: 910023e1    	add	x1, sp, #0x8
+100000540: 94000349    	bl	0x100001264 <_strlen+0x100001264>
+100000544: b9400be9    	ldr	w9, [sp, #0x8]
+100000548: b94013e8    	ldr	w8, [sp, #0x10]
+10000054c: 0b090108    	add	w8, w8, w9
+100000550: b90013e8    	str	w8, [sp, #0x10]
+100000554: 14000001    	b	0x100000558 <__Z5solvev+0x70>
+100000558: b9400fe8    	ldr	w8, [sp, #0xc]
+10000055c: 11000508    	add	w8, w8, #0x1
+100000560: b9000fe8    	str	w8, [sp, #0xc]
+100000564: 17ffffef    	b	0x100000520 <__Z5solvev+0x38>
+100000568: b94013e8    	ldr	w8, [sp, #0x10]
+10000056c: b85f83a9    	ldur	w9, [x29, #-0x8]
+100000570: 6b090108    	subs	w8, w8, w9
+100000574: 5400016d    	b.le	0x1000005a0 <__Z5solvev+0xb8>
+100000578: 14000001    	b	0x10000057c <__Z5solvev+0x94>
+10000057c: 90000020    	adrp	x0, 0x100004000 <_strlen+0x100004000>
+100000580: f9402800    	ldr	x0, [x0, #0x50]
+100000584: b0000001    	adrp	x1, 0x100001000 <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC2B8ne190102ERNS_13basic_ostreamIcS2_EE+0x18>
+100000588: 910d8021    	add	x1, x1, #0x360
+10000058c: 94000023    	bl	0x100000618 <__ZNSt3__1lsB8ne190102INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_PKc>
+100000590: 90000001    	adrp	x1, 0x100000000 <_strlen+0x100000000>
+100000594: 911a3021    	add	x1, x1, #0x68c
+100000598: 94000032    	bl	0x100000660 <__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsB8ne190102EPFRS3_S4_E>
+10000059c: 1400001c    	b	0x10000060c <__Z5solvev+0x124>
+1000005a0: b85f83a8    	ldur	w8, [x29, #-0x8]
+1000005a4: b94013e9    	ldr	w9, [sp, #0x10]
+1000005a8: 6b090108    	subs	w8, w8, w9
+1000005ac: b85f43aa    	ldur	w10, [x29, #-0xc]
+1000005b0: 1aca0d09    	sdiv	w9, w8, w10
+1000005b4: 1b0a7d29    	mul	w9, w9, w10
+1000005b8: 6b090108    	subs	w8, w8, w9
+1000005bc: 34000168    	cbz	w8, 0x1000005e8 <__Z5solvev+0x100>
+1000005c0: 14000001    	b	0x1000005c4 <__Z5solvev+0xdc>
+1000005c4: 90000020    	adrp	x0, 0x100004000 <_strlen+0x100004000>
+1000005c8: f9402800    	ldr	x0, [x0, #0x50]
+1000005cc: b0000001    	adrp	x1, 0x100001000 <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC2B8ne190102ERNS_13basic_ostreamIcS2_EE+0x18>
+1000005d0: 910d8021    	add	x1, x1, #0x360
+1000005d4: 94000011    	bl	0x100000618 <__ZNSt3__1lsB8ne190102INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_PKc>
+1000005d8: 90000001    	adrp	x1, 0x100000000 <_strlen+0x100000000>
+1000005dc: 911a3021    	add	x1, x1, #0x68c
+1000005e0: 94000020    	bl	0x100000660 <__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsB8ne190102EPFRS3_S4_E>
+1000005e4: 1400000a    	b	0x10000060c <__Z5solvev+0x124>
+1000005e8: 90000020    	adrp	x0, 0x100004000 <_strlen+0x100004000>
+1000005ec: f9402800    	ldr	x0, [x0, #0x50]
+1000005f0: b0000001    	adrp	x1, 0x100001000 <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC2B8ne190102ERNS_13basic_ostreamIcS2_EE+0x18>
+1000005f4: 910d8c21    	add	x1, x1, #0x363
+1000005f8: 94000008    	bl	0x100000618 <__ZNSt3__1lsB8ne190102INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_PKc>
+1000005fc: 90000001    	adrp	x1, 0x100000000 <_strlen+0x100000000>
+100000600: 911a3021    	add	x1, x1, #0x68c
+100000604: 94000017    	bl	0x100000660 <__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsB8ne190102EPFRS3_S4_E>
+100000608: 14000001    	b	0x10000060c <__Z5solvev+0x124>
+10000060c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000610: 9100c3ff    	add	sp, sp, #0x30
+100000614: d65f03c0    	ret
+
+0000000100000618 <__ZNSt3__1lsB8ne190102INS_11char_traitsIcEEEERNS_13basic_ostreamIcT_EES6_PKc>:
+100000618: d100c3ff    	sub	sp, sp, #0x30
+10000061c: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000620: 910083fd    	add	x29, sp, #0x20
+100000624: f81f83a0    	stur	x0, [x29, #-0x8]
+100000628: f9000be1    	str	x1, [sp, #0x10]
+10000062c: f85f83a8    	ldur	x8, [x29, #-0x8]
+100000630: f90007e8    	str	x8, [sp, #0x8]
+100000634: f9400be8    	ldr	x8, [sp, #0x10]
+100000638: f90003e8    	str	x8, [sp]
+10000063c: f9400be0    	ldr	x0, [sp, #0x10]
+100000640: 940000ba    	bl	0x100000928 <__ZNSt3__111char_traitsIcE6lengthB8ne190102EPKc>
+100000644: f94003e1    	ldr	x1, [sp]
+100000648: aa0003e2    	mov	x2, x0
+10000064c: f94007e0    	ldr	x0, [sp, #0x8]
+100000650: 9400003d    	bl	0x100000744 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m>
+100000654: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000658: 9100c3ff    	add	sp, sp, #0x30
+10000065c: d65f03c0    	ret
+
+0000000100000660 <__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEElsB8ne190102EPFRS3_S4_E>:
+100000660: d10083ff    	sub	sp, sp, #0x20
+100000664: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000668: 910043fd    	add	x29, sp, #0x10
+10000066c: f90007e0    	str	x0, [sp, #0x8]
+100000670: f90003e1    	str	x1, [sp]
+100000674: f94007e0    	ldr	x0, [sp, #0x8]
+100000678: f94003e8    	ldr	x8, [sp]
+10000067c: d63f0100    	blr	x8
+100000680: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000684: 910083ff    	add	sp, sp, #0x20
+100000688: d65f03c0    	ret
+
+000000010000068c <__ZNSt3__14endlB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_>:
+10000068c: d10083ff    	sub	sp, sp, #0x20
+100000690: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000694: 910043fd    	add	x29, sp, #0x10
+100000698: f90007e0    	str	x0, [sp, #0x8]
+10000069c: f94007e8    	ldr	x8, [sp, #0x8]
+1000006a0: f90003e8    	str	x8, [sp]
+1000006a4: f94007e8    	ldr	x8, [sp, #0x8]
+1000006a8: f9400109    	ldr	x9, [x8]
+1000006ac: f85e8129    	ldur	x9, [x9, #-0x18]
+1000006b0: 8b090100    	add	x0, x8, x9
+1000006b4: 52800141    	mov	w1, #0xa                ; =10
+1000006b8: 9400027e    	bl	0x1000010b0 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5widenB8ne190102Ec>
+1000006bc: aa0003e1    	mov	x1, x0
+1000006c0: f94003e0    	ldr	x0, [sp]
+1000006c4: 940002eb    	bl	0x100001270 <_strlen+0x100001270>
+1000006c8: f94007e0    	ldr	x0, [sp, #0x8]
+1000006cc: 940002ec    	bl	0x10000127c <_strlen+0x10000127c>
+1000006d0: f94007e0    	ldr	x0, [sp, #0x8]
+1000006d4: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1000006d8: 910083ff    	add	sp, sp, #0x20
+1000006dc: d65f03c0    	ret
+
+00000001000006e0 <_main>:
+1000006e0: d10083ff    	sub	sp, sp, #0x20
+1000006e4: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1000006e8: 910043fd    	add	x29, sp, #0x10
+1000006ec: b81fc3bf    	stur	wzr, [x29, #-0x4]
+1000006f0: 90000020    	adrp	x0, 0x100004000 <_strlen+0x100004000>
+1000006f4: f9402400    	ldr	x0, [x0, #0x48]
+1000006f8: 910023e1    	add	x1, sp, #0x8
+1000006fc: 940002da    	bl	0x100001264 <_strlen+0x100001264>
+100000700: b90007ff    	str	wzr, [sp, #0x4]
+100000704: 14000001    	b	0x100000708 <_main+0x28>
+100000708: b94007e8    	ldr	w8, [sp, #0x4]
+10000070c: b9400be9    	ldr	w9, [sp, #0x8]
+100000710: 6b090108    	subs	w8, w8, w9
+100000714: 5400010a    	b.ge	0x100000734 <_main+0x54>
+100000718: 14000001    	b	0x10000071c <_main+0x3c>
+10000071c: 97ffff73    	bl	0x1000004e8 <__Z5solvev>
+100000720: 14000001    	b	0x100000724 <_main+0x44>
+100000724: b94007e8    	ldr	w8, [sp, #0x4]
+100000728: 11000508    	add	w8, w8, #0x1
+10000072c: b90007e8    	str	w8, [sp, #0x4]
+100000730: 17fffff6    	b	0x100000708 <_main+0x28>
+100000734: b85fc3a0    	ldur	w0, [x29, #-0x4]
+100000738: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+10000073c: 910083ff    	add	sp, sp, #0x20
+100000740: d65f03c0    	ret
+
+0000000100000744 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m>:
+100000744: d10283ff    	sub	sp, sp, #0xa0
+100000748: a9097bfd    	stp	x29, x30, [sp, #0x90]
+10000074c: 910243fd    	add	x29, sp, #0x90
+100000750: f81f83a0    	stur	x0, [x29, #-0x8]
+100000754: f81f03a1    	stur	x1, [x29, #-0x10]
+100000758: f81e83a2    	stur	x2, [x29, #-0x18]
+10000075c: f85f83a1    	ldur	x1, [x29, #-0x8]
+100000760: d100a3a0    	sub	x0, x29, #0x28
+100000764: 940002c9    	bl	0x100001288 <_strlen+0x100001288>
+100000768: 14000001    	b	0x10000076c <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x28>
+10000076c: d100a3a0    	sub	x0, x29, #0x28
+100000770: 94000077    	bl	0x10000094c <__ZNKSt3__113basic_ostreamIcNS_11char_traitsIcEEE6sentrycvbB8ne190102Ev>
+100000774: b90047e0    	str	w0, [sp, #0x44]
+100000778: 14000001    	b	0x10000077c <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x38>
+10000077c: b94047e8    	ldr	w8, [sp, #0x44]
+100000780: 36000bc8    	tbz	w8, #0x0, 0x1000008f8 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1b4>
+100000784: 14000001    	b	0x100000788 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x44>
+100000788: f85f83a1    	ldur	x1, [x29, #-0x8]
+10000078c: 910123e0    	add	x0, sp, #0x48
+100000790: 940000fb    	bl	0x100000b7c <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC1B8ne190102ERNS_13basic_ostreamIcS2_EE>
+100000794: f85f03a8    	ldur	x8, [x29, #-0x10]
+100000798: f9001fe8    	str	x8, [sp, #0x38]
+10000079c: f85f83a8    	ldur	x8, [x29, #-0x8]
+1000007a0: f9400109    	ldr	x9, [x8]
+1000007a4: f85e8129    	ldur	x9, [x9, #-0x18]
+1000007a8: 8b090100    	add	x0, x8, x9
+1000007ac: 94000101    	bl	0x100000bb0 <__ZNKSt3__18ios_base5flagsB8ne190102Ev>
+1000007b0: b90043e0    	str	w0, [sp, #0x40]
+1000007b4: 14000001    	b	0x1000007b8 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x74>
+1000007b8: b94043e8    	ldr	w8, [sp, #0x40]
+1000007bc: 52801609    	mov	w9, #0xb0               ; =176
+1000007c0: 0a090108    	and	w8, w8, w9
+1000007c4: 71008108    	subs	w8, w8, #0x20
+1000007c8: 540000e1    	b.ne	0x1000007e4 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0xa0>
+1000007cc: 14000001    	b	0x1000007d0 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x8c>
+1000007d0: f85f03a8    	ldur	x8, [x29, #-0x10]
+1000007d4: f85e83a9    	ldur	x9, [x29, #-0x18]
+1000007d8: 8b090108    	add	x8, x8, x9
+1000007dc: f9001be8    	str	x8, [sp, #0x30]
+1000007e0: 14000004    	b	0x1000007f0 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0xac>
+1000007e4: f85f03a8    	ldur	x8, [x29, #-0x10]
+1000007e8: f9001be8    	str	x8, [sp, #0x30]
+1000007ec: 14000001    	b	0x1000007f0 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0xac>
+1000007f0: f9401be8    	ldr	x8, [sp, #0x30]
+1000007f4: f9000be8    	str	x8, [sp, #0x10]
+1000007f8: f85f03a8    	ldur	x8, [x29, #-0x10]
+1000007fc: f85e83a9    	ldur	x9, [x29, #-0x18]
+100000800: 8b090108    	add	x8, x8, x9
+100000804: f9000fe8    	str	x8, [sp, #0x18]
+100000808: f85f83a8    	ldur	x8, [x29, #-0x8]
+10000080c: f9400109    	ldr	x9, [x8]
+100000810: f85e8129    	ldur	x9, [x9, #-0x18]
+100000814: 8b090108    	add	x8, x8, x9
+100000818: f90013e8    	str	x8, [sp, #0x20]
+10000081c: f85f83a8    	ldur	x8, [x29, #-0x8]
+100000820: f9400109    	ldr	x9, [x8]
+100000824: f85e8129    	ldur	x9, [x9, #-0x18]
+100000828: 8b090100    	add	x0, x8, x9
+10000082c: 940000e7    	bl	0x100000bc8 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE4fillB8ne190102Ev>
+100000830: b9002fe0    	str	w0, [sp, #0x2c]
+100000834: 14000001    	b	0x100000838 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0xf4>
+100000838: b9402fe5    	ldr	w5, [sp, #0x2c]
+10000083c: f94013e4    	ldr	x4, [sp, #0x20]
+100000840: f9400fe3    	ldr	x3, [sp, #0x18]
+100000844: f9400be2    	ldr	x2, [sp, #0x10]
+100000848: f9401fe1    	ldr	x1, [sp, #0x38]
+10000084c: f94027e0    	ldr	x0, [sp, #0x48]
+100000850: 94000046    	bl	0x100000968 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_>
+100000854: f90007e0    	str	x0, [sp, #0x8]
+100000858: 14000001    	b	0x10000085c <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x118>
+10000085c: f94007e8    	ldr	x8, [sp, #0x8]
+100000860: d10103a0    	sub	x0, x29, #0x40
+100000864: f81c03a8    	stur	x8, [x29, #-0x40]
+100000868: 940000f1    	bl	0x100000c2c <__ZNKSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEE6failedB8ne190102Ev>
+10000086c: 36000440    	tbz	w0, #0x0, 0x1000008f4 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1b0>
+100000870: 14000001    	b	0x100000874 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x130>
+100000874: f85f83a8    	ldur	x8, [x29, #-0x8]
+100000878: f9400109    	ldr	x9, [x8]
+10000087c: f85e8129    	ldur	x9, [x9, #-0x18]
+100000880: 8b090100    	add	x0, x8, x9
+100000884: 528000a1    	mov	w1, #0x5                ; =5
+100000888: 940000f1    	bl	0x100000c4c <__ZNSt3__19basic_iosIcNS_11char_traitsIcEEE8setstateB8ne190102Ej>
+10000088c: 14000001    	b	0x100000890 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x14c>
+100000890: 14000019    	b	0x1000008f4 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1b0>
+100000894: f81d03a0    	stur	x0, [x29, #-0x30]
+100000898: aa0103e8    	mov	x8, x1
+10000089c: b81cc3a8    	stur	w8, [x29, #-0x34]
+1000008a0: 14000007    	b	0x1000008bc <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x178>
+1000008a4: f81d03a0    	stur	x0, [x29, #-0x30]
+1000008a8: aa0103e8    	mov	x8, x1
+1000008ac: b81cc3a8    	stur	w8, [x29, #-0x34]
+1000008b0: d100a3a0    	sub	x0, x29, #0x28
+1000008b4: 94000278    	bl	0x100001294 <_strlen+0x100001294>
+1000008b8: 14000001    	b	0x1000008bc <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x178>
+1000008bc: f85d03a0    	ldur	x0, [x29, #-0x30]
+1000008c0: 94000284    	bl	0x1000012d0 <_strlen+0x1000012d0>
+1000008c4: f85f83a8    	ldur	x8, [x29, #-0x8]
+1000008c8: f9400109    	ldr	x9, [x8]
+1000008cc: f85e8129    	ldur	x9, [x9, #-0x18]
+1000008d0: 8b090100    	add	x0, x8, x9
+1000008d4: 94000276    	bl	0x1000012ac <_strlen+0x1000012ac>
+1000008d8: 14000001    	b	0x1000008dc <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x198>
+1000008dc: 94000280    	bl	0x1000012dc <_strlen+0x1000012dc>
+1000008e0: 14000001    	b	0x1000008e4 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1a0>
+1000008e4: f85f83a0    	ldur	x0, [x29, #-0x8]
+1000008e8: a9497bfd    	ldp	x29, x30, [sp, #0x90]
+1000008ec: 910283ff    	add	sp, sp, #0xa0
+1000008f0: d65f03c0    	ret
+1000008f4: 14000001    	b	0x1000008f8 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1b4>
+1000008f8: d100a3a0    	sub	x0, x29, #0x28
+1000008fc: 94000266    	bl	0x100001294 <_strlen+0x100001294>
+100000900: 17fffff9    	b	0x1000008e4 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1a0>
+100000904: f81d03a0    	stur	x0, [x29, #-0x30]
+100000908: aa0103e8    	mov	x8, x1
+10000090c: b81cc3a8    	stur	w8, [x29, #-0x34]
+100000910: 94000273    	bl	0x1000012dc <_strlen+0x1000012dc>
+100000914: 14000001    	b	0x100000918 <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1d4>
+100000918: 14000001    	b	0x10000091c <__ZNSt3__124__put_character_sequenceB8ne190102IcNS_11char_traitsIcEEEERNS_13basic_ostreamIT_T0_EES7_PKS4_m+0x1d8>
+10000091c: f85d03a0    	ldur	x0, [x29, #-0x30]
+100000920: 94000242    	bl	0x100001228 <_strlen+0x100001228>
+100000924: 940000d5    	bl	0x100000c78 <___clang_call_terminate>
+
+0000000100000928 <__ZNSt3__111char_traitsIcE6lengthB8ne190102EPKc>:
+100000928: d10083ff    	sub	sp, sp, #0x20
+10000092c: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000930: 910043fd    	add	x29, sp, #0x10
+100000934: f90007e0    	str	x0, [sp, #0x8]
+100000938: f94007e0    	ldr	x0, [sp, #0x8]
+10000093c: 94000232    	bl	0x100001204 <__ZNSt3__118__constexpr_strlenB8ne190102IcEEmPKT_>
+100000940: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000944: 910083ff    	add	sp, sp, #0x20
+100000948: d65f03c0    	ret
+
+000000010000094c <__ZNKSt3__113basic_ostreamIcNS_11char_traitsIcEEE6sentrycvbB8ne190102Ev>:
+10000094c: d10043ff    	sub	sp, sp, #0x10
+100000950: f90007e0    	str	x0, [sp, #0x8]
+100000954: f94007e8    	ldr	x8, [sp, #0x8]
+100000958: 39400108    	ldrb	w8, [x8]
+10000095c: 12000100    	and	w0, w8, #0x1
+100000960: 910043ff    	add	sp, sp, #0x10
+100000964: d65f03c0    	ret
+
+0000000100000968 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_>:
+100000968: d10283ff    	sub	sp, sp, #0xa0
+10000096c: a9097bfd    	stp	x29, x30, [sp, #0x90]
+100000970: 910243fd    	add	x29, sp, #0x90
+100000974: f81f03a0    	stur	x0, [x29, #-0x10]
+100000978: f81e83a1    	stur	x1, [x29, #-0x18]
+10000097c: f81e03a2    	stur	x2, [x29, #-0x20]
+100000980: f81d83a3    	stur	x3, [x29, #-0x28]
+100000984: f81d03a4    	stur	x4, [x29, #-0x30]
+100000988: 381cf3a5    	sturb	w5, [x29, #-0x31]
+10000098c: f85f03a8    	ldur	x8, [x29, #-0x10]
+100000990: b50000a8    	cbnz	x8, 0x1000009a4 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x3c>
+100000994: 14000001    	b	0x100000998 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x30>
+100000998: f85f03a8    	ldur	x8, [x29, #-0x10]
+10000099c: f81f83a8    	stur	x8, [x29, #-0x8]
+1000009a0: 14000071    	b	0x100000b64 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1fc>
+1000009a4: f85d83a8    	ldur	x8, [x29, #-0x28]
+1000009a8: f85e83a9    	ldur	x9, [x29, #-0x18]
+1000009ac: eb090108    	subs	x8, x8, x9
+1000009b0: f81c03a8    	stur	x8, [x29, #-0x40]
+1000009b4: f85d03a0    	ldur	x0, [x29, #-0x30]
+1000009b8: 940000b4    	bl	0x100000c88 <__ZNKSt3__18ios_base5widthB8ne190102Ev>
+1000009bc: f90027e0    	str	x0, [sp, #0x48]
+1000009c0: f94027e8    	ldr	x8, [sp, #0x48]
+1000009c4: f85c03a9    	ldur	x9, [x29, #-0x40]
+1000009c8: eb090108    	subs	x8, x8, x9
+1000009cc: 540000ed    	b.le	0x1000009e8 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x80>
+1000009d0: 14000001    	b	0x1000009d4 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x6c>
+1000009d4: f85c03a9    	ldur	x9, [x29, #-0x40]
+1000009d8: f94027e8    	ldr	x8, [sp, #0x48]
+1000009dc: eb090108    	subs	x8, x8, x9
+1000009e0: f90027e8    	str	x8, [sp, #0x48]
+1000009e4: 14000003    	b	0x1000009f0 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x88>
+1000009e8: f90027ff    	str	xzr, [sp, #0x48]
+1000009ec: 14000001    	b	0x1000009f0 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x88>
+1000009f0: f85e03a8    	ldur	x8, [x29, #-0x20]
+1000009f4: f85e83a9    	ldur	x9, [x29, #-0x18]
+1000009f8: eb090108    	subs	x8, x8, x9
+1000009fc: f90023e8    	str	x8, [sp, #0x40]
+100000a00: f94023e8    	ldr	x8, [sp, #0x40]
+100000a04: f1000108    	subs	x8, x8, #0x0
+100000a08: 540001ed    	b.le	0x100000a44 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0xdc>
+100000a0c: 14000001    	b	0x100000a10 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0xa8>
+100000a10: f85f03a0    	ldur	x0, [x29, #-0x10]
+100000a14: f85e83a1    	ldur	x1, [x29, #-0x18]
+100000a18: f94023e2    	ldr	x2, [sp, #0x40]
+100000a1c: 940000a1    	bl	0x100000ca0 <__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5sputnB8ne190102EPKcl>
+100000a20: f94023e8    	ldr	x8, [sp, #0x40]
+100000a24: eb080008    	subs	x8, x0, x8
+100000a28: 540000c0    	b.eq	0x100000a40 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0xd8>
+100000a2c: 14000001    	b	0x100000a30 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0xc8>
+100000a30: f81f03bf    	stur	xzr, [x29, #-0x10]
+100000a34: f85f03a8    	ldur	x8, [x29, #-0x10]
+100000a38: f81f83a8    	stur	x8, [x29, #-0x8]
+100000a3c: 1400004a    	b	0x100000b64 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1fc>
+100000a40: 14000001    	b	0x100000a44 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0xdc>
+100000a44: f94027e8    	ldr	x8, [sp, #0x48]
+100000a48: f1000108    	subs	x8, x8, #0x0
+100000a4c: 5400056d    	b.le	0x100000af8 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x190>
+100000a50: 14000001    	b	0x100000a54 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0xec>
+100000a54: f94027e1    	ldr	x1, [sp, #0x48]
+100000a58: 38dcf3a2    	ldursb	w2, [x29, #-0x31]
+100000a5c: 9100a3e0    	add	x0, sp, #0x28
+100000a60: f90003e0    	str	x0, [sp]
+100000a64: 9400009e    	bl	0x100000cdc <__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B8ne190102Emc>
+100000a68: f94003e0    	ldr	x0, [sp]
+100000a6c: f85f03a8    	ldur	x8, [x29, #-0x10]
+100000a70: f90007e8    	str	x8, [sp, #0x8]
+100000a74: 940000a9    	bl	0x100000d18 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4dataB8ne190102Ev>
+100000a78: aa0003e1    	mov	x1, x0
+100000a7c: f94007e0    	ldr	x0, [sp, #0x8]
+100000a80: f94027e2    	ldr	x2, [sp, #0x48]
+100000a84: 94000087    	bl	0x100000ca0 <__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5sputnB8ne190102EPKcl>
+100000a88: f9000be0    	str	x0, [sp, #0x10]
+100000a8c: 14000001    	b	0x100000a90 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x128>
+100000a90: f9400be8    	ldr	x8, [sp, #0x10]
+100000a94: f94027e9    	ldr	x9, [sp, #0x48]
+100000a98: eb090108    	subs	x8, x8, x9
+100000a9c: 540001c0    	b.eq	0x100000ad4 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x16c>
+100000aa0: 14000001    	b	0x100000aa4 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x13c>
+100000aa4: f81f03bf    	stur	xzr, [x29, #-0x10]
+100000aa8: f85f03a8    	ldur	x8, [x29, #-0x10]
+100000aac: f81f83a8    	stur	x8, [x29, #-0x8]
+100000ab0: 52800028    	mov	w8, #0x1                ; =1
+100000ab4: b9001be8    	str	w8, [sp, #0x18]
+100000ab8: 14000009    	b	0x100000adc <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x174>
+100000abc: f90013e0    	str	x0, [sp, #0x20]
+100000ac0: aa0103e8    	mov	x8, x1
+100000ac4: b9001fe8    	str	w8, [sp, #0x1c]
+100000ac8: 9100a3e0    	add	x0, sp, #0x28
+100000acc: 940001e3    	bl	0x100001258 <_strlen+0x100001258>
+100000ad0: 14000029    	b	0x100000b74 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x20c>
+100000ad4: b9001bff    	str	wzr, [sp, #0x18]
+100000ad8: 14000001    	b	0x100000adc <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x174>
+100000adc: 9100a3e0    	add	x0, sp, #0x28
+100000ae0: 940001de    	bl	0x100001258 <_strlen+0x100001258>
+100000ae4: b9401be8    	ldr	w8, [sp, #0x18]
+100000ae8: 34000068    	cbz	w8, 0x100000af4 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x18c>
+100000aec: 14000001    	b	0x100000af0 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x188>
+100000af0: 1400001d    	b	0x100000b64 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1fc>
+100000af4: 14000001    	b	0x100000af8 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x190>
+100000af8: f85d83a8    	ldur	x8, [x29, #-0x28]
+100000afc: f85e03a9    	ldur	x9, [x29, #-0x20]
+100000b00: eb090108    	subs	x8, x8, x9
+100000b04: f90023e8    	str	x8, [sp, #0x40]
+100000b08: f94023e8    	ldr	x8, [sp, #0x40]
+100000b0c: f1000108    	subs	x8, x8, #0x0
+100000b10: 540001ed    	b.le	0x100000b4c <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1e4>
+100000b14: 14000001    	b	0x100000b18 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1b0>
+100000b18: f85f03a0    	ldur	x0, [x29, #-0x10]
+100000b1c: f85e03a1    	ldur	x1, [x29, #-0x20]
+100000b20: f94023e2    	ldr	x2, [sp, #0x40]
+100000b24: 9400005f    	bl	0x100000ca0 <__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5sputnB8ne190102EPKcl>
+100000b28: f94023e8    	ldr	x8, [sp, #0x40]
+100000b2c: eb080008    	subs	x8, x0, x8
+100000b30: 540000c0    	b.eq	0x100000b48 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1e0>
+100000b34: 14000001    	b	0x100000b38 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1d0>
+100000b38: f81f03bf    	stur	xzr, [x29, #-0x10]
+100000b3c: f85f03a8    	ldur	x8, [x29, #-0x10]
+100000b40: f81f83a8    	stur	x8, [x29, #-0x8]
+100000b44: 14000008    	b	0x100000b64 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1fc>
+100000b48: 14000001    	b	0x100000b4c <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1e4>
+100000b4c: f85d03a0    	ldur	x0, [x29, #-0x30]
+100000b50: d2800001    	mov	x1, #0x0                ; =0
+100000b54: 9400007b    	bl	0x100000d40 <__ZNSt3__18ios_base5widthB8ne190102El>
+100000b58: f85f03a8    	ldur	x8, [x29, #-0x10]
+100000b5c: f81f83a8    	stur	x8, [x29, #-0x8]
+100000b60: 14000001    	b	0x100000b64 <__ZNSt3__116__pad_and_outputB8ne190102IcNS_11char_traitsIcEEEENS_19ostreambuf_iteratorIT_T0_EES6_PKS4_S8_S8_RNS_8ios_baseES4_+0x1fc>
+100000b64: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000b68: a9497bfd    	ldp	x29, x30, [sp, #0x90]
+100000b6c: 910283ff    	add	sp, sp, #0xa0
+100000b70: d65f03c0    	ret
+100000b74: f94013e0    	ldr	x0, [sp, #0x20]
+100000b78: 940001ac    	bl	0x100001228 <_strlen+0x100001228>
+
+0000000100000b7c <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC1B8ne190102ERNS_13basic_ostreamIcS2_EE>:
+100000b7c: d100c3ff    	sub	sp, sp, #0x30
+100000b80: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000b84: 910083fd    	add	x29, sp, #0x20
+100000b88: f81f83a0    	stur	x0, [x29, #-0x8]
+100000b8c: f9000be1    	str	x1, [sp, #0x10]
+100000b90: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000b94: f90007e0    	str	x0, [sp, #0x8]
+100000b98: f9400be1    	ldr	x1, [sp, #0x10]
+100000b9c: 94000113    	bl	0x100000fe8 <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC2B8ne190102ERNS_13basic_ostreamIcS2_EE>
+100000ba0: f94007e0    	ldr	x0, [sp, #0x8]
+100000ba4: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000ba8: 9100c3ff    	add	sp, sp, #0x30
+100000bac: d65f03c0    	ret
+
+0000000100000bb0 <__ZNKSt3__18ios_base5flagsB8ne190102Ev>:
+100000bb0: d10043ff    	sub	sp, sp, #0x10
+100000bb4: f90007e0    	str	x0, [sp, #0x8]
+100000bb8: f94007e8    	ldr	x8, [sp, #0x8]
+100000bbc: b9400900    	ldr	w0, [x8, #0x8]
+100000bc0: 910043ff    	add	sp, sp, #0x10
+100000bc4: d65f03c0    	ret
+
+0000000100000bc8 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE4fillB8ne190102Ev>:
+100000bc8: d10083ff    	sub	sp, sp, #0x20
+100000bcc: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000bd0: 910043fd    	add	x29, sp, #0x10
+100000bd4: f90007e0    	str	x0, [sp, #0x8]
+100000bd8: f94007e8    	ldr	x8, [sp, #0x8]
+100000bdc: f90003e8    	str	x8, [sp]
+100000be0: 91024100    	add	x0, x8, #0x90
+100000be4: 94000125    	bl	0x100001078 <__ZNKSt3__118_SentinelValueFillINS_11char_traitsIcEEE8__is_setB8ne190102Ev>
+100000be8: 37000140    	tbnz	w0, #0x0, 0x100000c10 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE4fillB8ne190102Ev+0x48>
+100000bec: 14000001    	b	0x100000bf0 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE4fillB8ne190102Ev+0x28>
+100000bf0: f94003e0    	ldr	x0, [sp]
+100000bf4: 52800401    	mov	w1, #0x20               ; =32
+100000bf8: 9400012e    	bl	0x1000010b0 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5widenB8ne190102Ec>
+100000bfc: f94003e8    	ldr	x8, [sp]
+100000c00: aa0003e1    	mov	x1, x0
+100000c04: 91024100    	add	x0, x8, #0x90
+100000c08: 9400014a    	bl	0x100001130 <__ZNSt3__118_SentinelValueFillINS_11char_traitsIcEEEaSB8ne190102Ei>
+100000c0c: 14000001    	b	0x100000c10 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE4fillB8ne190102Ev+0x48>
+100000c10: f94003e8    	ldr	x8, [sp]
+100000c14: 91024100    	add	x0, x8, #0x90
+100000c18: 9400014e    	bl	0x100001150 <__ZNKSt3__118_SentinelValueFillINS_11char_traitsIcEEE5__getB8ne190102Ev>
+100000c1c: 13001c00    	sxtb	w0, w0
+100000c20: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000c24: 910083ff    	add	sp, sp, #0x20
+100000c28: d65f03c0    	ret
+
+0000000100000c2c <__ZNKSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEE6failedB8ne190102Ev>:
+100000c2c: d10043ff    	sub	sp, sp, #0x10
+100000c30: f90007e0    	str	x0, [sp, #0x8]
+100000c34: f94007e8    	ldr	x8, [sp, #0x8]
+100000c38: f9400108    	ldr	x8, [x8]
+100000c3c: f1000108    	subs	x8, x8, #0x0
+100000c40: 1a9f17e0    	cset	w0, eq
+100000c44: 910043ff    	add	sp, sp, #0x10
+100000c48: d65f03c0    	ret
+
+0000000100000c4c <__ZNSt3__19basic_iosIcNS_11char_traitsIcEEE8setstateB8ne190102Ej>:
+100000c4c: d10083ff    	sub	sp, sp, #0x20
+100000c50: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000c54: 910043fd    	add	x29, sp, #0x10
+100000c58: f90007e0    	str	x0, [sp, #0x8]
+100000c5c: b90007e1    	str	w1, [sp, #0x4]
+100000c60: f94007e0    	ldr	x0, [sp, #0x8]
+100000c64: b94007e1    	ldr	w1, [sp, #0x4]
+100000c68: 9400015a    	bl	0x1000011d0 <__ZNSt3__18ios_base8setstateB8ne190102Ej>
+100000c6c: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000c70: 910083ff    	add	sp, sp, #0x20
+100000c74: d65f03c0    	ret
+
+0000000100000c78 <___clang_call_terminate>:
+100000c78: a9bf7bfd    	stp	x29, x30, [sp, #-0x10]!
+100000c7c: 910003fd    	mov	x29, sp
+100000c80: 94000194    	bl	0x1000012d0 <_strlen+0x1000012d0>
+100000c84: 94000190    	bl	0x1000012c4 <_strlen+0x1000012c4>
+
+0000000100000c88 <__ZNKSt3__18ios_base5widthB8ne190102Ev>:
+100000c88: d10043ff    	sub	sp, sp, #0x10
+100000c8c: f90007e0    	str	x0, [sp, #0x8]
+100000c90: f94007e8    	ldr	x8, [sp, #0x8]
+100000c94: f9400d00    	ldr	x0, [x8, #0x18]
+100000c98: 910043ff    	add	sp, sp, #0x10
+100000c9c: d65f03c0    	ret
+
+0000000100000ca0 <__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5sputnB8ne190102EPKcl>:
+100000ca0: d100c3ff    	sub	sp, sp, #0x30
+100000ca4: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000ca8: 910083fd    	add	x29, sp, #0x20
+100000cac: f81f83a0    	stur	x0, [x29, #-0x8]
+100000cb0: f9000be1    	str	x1, [sp, #0x10]
+100000cb4: f90007e2    	str	x2, [sp, #0x8]
+100000cb8: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000cbc: f9400be1    	ldr	x1, [sp, #0x10]
+100000cc0: f94007e2    	ldr	x2, [sp, #0x8]
+100000cc4: f9400008    	ldr	x8, [x0]
+100000cc8: f9403108    	ldr	x8, [x8, #0x60]
+100000ccc: d63f0100    	blr	x8
+100000cd0: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000cd4: 9100c3ff    	add	sp, sp, #0x30
+100000cd8: d65f03c0    	ret
+
+0000000100000cdc <__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1B8ne190102Emc>:
+100000cdc: d100c3ff    	sub	sp, sp, #0x30
+100000ce0: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000ce4: 910083fd    	add	x29, sp, #0x20
+100000ce8: f81f83a0    	stur	x0, [x29, #-0x8]
+100000cec: f9000be1    	str	x1, [sp, #0x10]
+100000cf0: 39003fe2    	strb	w2, [sp, #0xf]
+100000cf4: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000cf8: f90003e0    	str	x0, [sp]
+100000cfc: f9400be1    	ldr	x1, [sp, #0x10]
+100000d00: 39c03fe2    	ldrsb	w2, [sp, #0xf]
+100000d04: 9400001a    	bl	0x100000d6c <__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne190102Emc>
+100000d08: f94003e0    	ldr	x0, [sp]
+100000d0c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000d10: 9100c3ff    	add	sp, sp, #0x30
+100000d14: d65f03c0    	ret
+
+0000000100000d18 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4dataB8ne190102Ev>:
+100000d18: d10083ff    	sub	sp, sp, #0x20
+100000d1c: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000d20: 910043fd    	add	x29, sp, #0x10
+100000d24: f90007e0    	str	x0, [sp, #0x8]
+100000d28: f94007e0    	ldr	x0, [sp, #0x8]
+100000d2c: 94000066    	bl	0x100000ec4 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE13__get_pointerB8ne190102Ev>
+100000d30: 94000060    	bl	0x100000eb0 <__ZNSt3__112__to_addressB8ne190102IKcEEPT_S3_>
+100000d34: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000d38: 910083ff    	add	sp, sp, #0x20
+100000d3c: d65f03c0    	ret
+
+0000000100000d40 <__ZNSt3__18ios_base5widthB8ne190102El>:
+100000d40: d10083ff    	sub	sp, sp, #0x20
+100000d44: f9000fe0    	str	x0, [sp, #0x18]
+100000d48: f9000be1    	str	x1, [sp, #0x10]
+100000d4c: f9400fe9    	ldr	x9, [sp, #0x18]
+100000d50: f9400d28    	ldr	x8, [x9, #0x18]
+100000d54: f90007e8    	str	x8, [sp, #0x8]
+100000d58: f9400be8    	ldr	x8, [sp, #0x10]
+100000d5c: f9000d28    	str	x8, [x9, #0x18]
+100000d60: f94007e0    	ldr	x0, [sp, #0x8]
+100000d64: 910083ff    	add	sp, sp, #0x20
+100000d68: d65f03c0    	ret
+
+0000000100000d6c <__ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne190102Emc>:
+100000d6c: d100c3ff    	sub	sp, sp, #0x30
+100000d70: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000d74: 910083fd    	add	x29, sp, #0x20
+100000d78: f81f83a0    	stur	x0, [x29, #-0x8]
+100000d7c: f9000be1    	str	x1, [sp, #0x10]
+100000d80: 39003fe2    	strb	w2, [sp, #0xf]
+100000d84: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000d88: f90003e0    	str	x0, [sp]
+100000d8c: 91003be1    	add	x1, sp, #0xe
+100000d90: 910037e2    	add	x2, sp, #0xd
+100000d94: 94000009    	bl	0x100000db8 <__ZNSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_EC1B8ne190102INS_18__default_init_tagESA_EEOT_OT0_>
+100000d98: f94003e0    	ldr	x0, [sp]
+100000d9c: f9400be1    	ldr	x1, [sp, #0x10]
+100000da0: 39c03fe2    	ldrsb	w2, [sp, #0xf]
+100000da4: 9400012a    	bl	0x10000124c <_strlen+0x10000124c>
+100000da8: f94003e0    	ldr	x0, [sp]
+100000dac: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000db0: 9100c3ff    	add	sp, sp, #0x30
+100000db4: d65f03c0    	ret
+
+0000000100000db8 <__ZNSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_EC1B8ne190102INS_18__default_init_tagESA_EEOT_OT0_>:
+100000db8: d100c3ff    	sub	sp, sp, #0x30
+100000dbc: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000dc0: 910083fd    	add	x29, sp, #0x20
+100000dc4: f81f83a0    	stur	x0, [x29, #-0x8]
+100000dc8: f9000be1    	str	x1, [sp, #0x10]
+100000dcc: f90007e2    	str	x2, [sp, #0x8]
+100000dd0: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000dd4: f90003e0    	str	x0, [sp]
+100000dd8: f9400be1    	ldr	x1, [sp, #0x10]
+100000ddc: f94007e2    	ldr	x2, [sp, #0x8]
+100000de0: 94000005    	bl	0x100000df4 <__ZNSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_EC2B8ne190102INS_18__default_init_tagESA_EEOT_OT0_>
+100000de4: f94003e0    	ldr	x0, [sp]
+100000de8: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000dec: 9100c3ff    	add	sp, sp, #0x30
+100000df0: d65f03c0    	ret
+
+0000000100000df4 <__ZNSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_EC2B8ne190102INS_18__default_init_tagESA_EEOT_OT0_>:
+100000df4: d10103ff    	sub	sp, sp, #0x40
+100000df8: a9037bfd    	stp	x29, x30, [sp, #0x30]
+100000dfc: 9100c3fd    	add	x29, sp, #0x30
+100000e00: f81f83a0    	stur	x0, [x29, #-0x8]
+100000e04: f81f03a1    	stur	x1, [x29, #-0x10]
+100000e08: f9000fe2    	str	x2, [sp, #0x18]
+100000e0c: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000e10: f90007e0    	str	x0, [sp, #0x8]
+100000e14: 94000007    	bl	0x100000e30 <__ZNSt3__122__compressed_pair_elemINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repELi0ELb0EEC2B8ne190102ENS_18__default_init_tagE>
+100000e18: f94007e0    	ldr	x0, [sp, #0x8]
+100000e1c: 9400000a    	bl	0x100000e44 <__ZNSt3__122__compressed_pair_elemINS_9allocatorIcEELi1ELb1EEC2B8ne190102ENS_18__default_init_tagE>
+100000e20: f94007e0    	ldr	x0, [sp, #0x8]
+100000e24: a9437bfd    	ldp	x29, x30, [sp, #0x30]
+100000e28: 910103ff    	add	sp, sp, #0x40
+100000e2c: d65f03c0    	ret
+
+0000000100000e30 <__ZNSt3__122__compressed_pair_elemINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repELi0ELb0EEC2B8ne190102ENS_18__default_init_tagE>:
+100000e30: d10043ff    	sub	sp, sp, #0x10
+100000e34: f90003e0    	str	x0, [sp]
+100000e38: f94003e0    	ldr	x0, [sp]
+100000e3c: 910043ff    	add	sp, sp, #0x10
+100000e40: d65f03c0    	ret
+
+0000000100000e44 <__ZNSt3__122__compressed_pair_elemINS_9allocatorIcEELi1ELb1EEC2B8ne190102ENS_18__default_init_tagE>:
+100000e44: d100c3ff    	sub	sp, sp, #0x30
+100000e48: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000e4c: 910083fd    	add	x29, sp, #0x20
+100000e50: f9000be0    	str	x0, [sp, #0x10]
+100000e54: f9400be0    	ldr	x0, [sp, #0x10]
+100000e58: f90007e0    	str	x0, [sp, #0x8]
+100000e5c: 94000005    	bl	0x100000e70 <__ZNSt3__19allocatorIcEC2B8ne190102Ev>
+100000e60: f94007e0    	ldr	x0, [sp, #0x8]
+100000e64: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000e68: 9100c3ff    	add	sp, sp, #0x30
+100000e6c: d65f03c0    	ret
+
+0000000100000e70 <__ZNSt3__19allocatorIcEC2B8ne190102Ev>:
+100000e70: d10083ff    	sub	sp, sp, #0x20
+100000e74: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000e78: 910043fd    	add	x29, sp, #0x10
+100000e7c: f90007e0    	str	x0, [sp, #0x8]
+100000e80: f94007e0    	ldr	x0, [sp, #0x8]
+100000e84: f90003e0    	str	x0, [sp]
+100000e88: 94000005    	bl	0x100000e9c <__ZNSt3__116__non_trivial_ifILb1ENS_9allocatorIcEEEC2B8ne190102Ev>
+100000e8c: f94003e0    	ldr	x0, [sp]
+100000e90: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000e94: 910083ff    	add	sp, sp, #0x20
+100000e98: d65f03c0    	ret
+
+0000000100000e9c <__ZNSt3__116__non_trivial_ifILb1ENS_9allocatorIcEEEC2B8ne190102Ev>:
+100000e9c: d10043ff    	sub	sp, sp, #0x10
+100000ea0: f90007e0    	str	x0, [sp, #0x8]
+100000ea4: f94007e0    	ldr	x0, [sp, #0x8]
+100000ea8: 910043ff    	add	sp, sp, #0x10
+100000eac: d65f03c0    	ret
+
+0000000100000eb0 <__ZNSt3__112__to_addressB8ne190102IKcEEPT_S3_>:
+100000eb0: d10043ff    	sub	sp, sp, #0x10
+100000eb4: f90007e0    	str	x0, [sp, #0x8]
+100000eb8: f94007e0    	ldr	x0, [sp, #0x8]
+100000ebc: 910043ff    	add	sp, sp, #0x10
+100000ec0: d65f03c0    	ret
+
+0000000100000ec4 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE13__get_pointerB8ne190102Ev>:
+100000ec4: d100c3ff    	sub	sp, sp, #0x30
+100000ec8: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000ecc: 910083fd    	add	x29, sp, #0x20
+100000ed0: f81f83a0    	stur	x0, [x29, #-0x8]
+100000ed4: f85f83a0    	ldur	x0, [x29, #-0x8]
+100000ed8: f9000be0    	str	x0, [sp, #0x10]
+100000edc: 9400000f    	bl	0x100000f18 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9__is_longB8ne190102Ev>
+100000ee0: 360000c0    	tbz	w0, #0x0, 0x100000ef8 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE13__get_pointerB8ne190102Ev+0x34>
+100000ee4: 14000001    	b	0x100000ee8 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE13__get_pointerB8ne190102Ev+0x24>
+100000ee8: f9400be0    	ldr	x0, [sp, #0x10]
+100000eec: 94000018    	bl	0x100000f4c <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE18__get_long_pointerB8ne190102Ev>
+100000ef0: f90007e0    	str	x0, [sp, #0x8]
+100000ef4: 14000005    	b	0x100000f08 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE13__get_pointerB8ne190102Ev+0x44>
+100000ef8: f9400be0    	ldr	x0, [sp, #0x10]
+100000efc: 9400001e    	bl	0x100000f74 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE19__get_short_pointerB8ne190102Ev>
+100000f00: f90007e0    	str	x0, [sp, #0x8]
+100000f04: 14000001    	b	0x100000f08 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE13__get_pointerB8ne190102Ev+0x44>
+100000f08: f94007e0    	ldr	x0, [sp, #0x8]
+100000f0c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100000f10: 9100c3ff    	add	sp, sp, #0x30
+100000f14: d65f03c0    	ret
+
+0000000100000f18 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9__is_longB8ne190102Ev>:
+100000f18: d10083ff    	sub	sp, sp, #0x20
+100000f1c: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000f20: 910043fd    	add	x29, sp, #0x10
+100000f24: f90007e0    	str	x0, [sp, #0x8]
+100000f28: f94007e0    	ldr	x0, [sp, #0x8]
+100000f2c: 9400001c    	bl	0x100000f9c <__ZNKSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_E5firstB8ne190102Ev>
+100000f30: 39405c08    	ldrb	w8, [x0, #0x17]
+100000f34: 53077d08    	lsr	w8, w8, #7
+100000f38: 71000108    	subs	w8, w8, #0x0
+100000f3c: 1a9f07e0    	cset	w0, ne
+100000f40: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000f44: 910083ff    	add	sp, sp, #0x20
+100000f48: d65f03c0    	ret
+
+0000000100000f4c <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE18__get_long_pointerB8ne190102Ev>:
+100000f4c: d10083ff    	sub	sp, sp, #0x20
+100000f50: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000f54: 910043fd    	add	x29, sp, #0x10
+100000f58: f90007e0    	str	x0, [sp, #0x8]
+100000f5c: f94007e0    	ldr	x0, [sp, #0x8]
+100000f60: 9400000f    	bl	0x100000f9c <__ZNKSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_E5firstB8ne190102Ev>
+100000f64: f9400000    	ldr	x0, [x0]
+100000f68: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000f6c: 910083ff    	add	sp, sp, #0x20
+100000f70: d65f03c0    	ret
+
+0000000100000f74 <__ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE19__get_short_pointerB8ne190102Ev>:
+100000f74: d10083ff    	sub	sp, sp, #0x20
+100000f78: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000f7c: 910043fd    	add	x29, sp, #0x10
+100000f80: f90007e0    	str	x0, [sp, #0x8]
+100000f84: f94007e0    	ldr	x0, [sp, #0x8]
+100000f88: 94000005    	bl	0x100000f9c <__ZNKSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_E5firstB8ne190102Ev>
+100000f8c: 94000012    	bl	0x100000fd4 <__ZNSt3__114pointer_traitsIPKcE10pointer_toB8ne190102ERS1_>
+100000f90: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000f94: 910083ff    	add	sp, sp, #0x20
+100000f98: d65f03c0    	ret
+
+0000000100000f9c <__ZNKSt3__117__compressed_pairINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repES5_E5firstB8ne190102Ev>:
+100000f9c: d10083ff    	sub	sp, sp, #0x20
+100000fa0: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100000fa4: 910043fd    	add	x29, sp, #0x10
+100000fa8: f90007e0    	str	x0, [sp, #0x8]
+100000fac: f94007e0    	ldr	x0, [sp, #0x8]
+100000fb0: 94000004    	bl	0x100000fc0 <__ZNKSt3__122__compressed_pair_elemINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repELi0ELb0EE5__getB8ne190102Ev>
+100000fb4: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100000fb8: 910083ff    	add	sp, sp, #0x20
+100000fbc: d65f03c0    	ret
+
+0000000100000fc0 <__ZNKSt3__122__compressed_pair_elemINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5__repELi0ELb0EE5__getB8ne190102Ev>:
+100000fc0: d10043ff    	sub	sp, sp, #0x10
+100000fc4: f90007e0    	str	x0, [sp, #0x8]
+100000fc8: f94007e0    	ldr	x0, [sp, #0x8]
+100000fcc: 910043ff    	add	sp, sp, #0x10
+100000fd0: d65f03c0    	ret
+
+0000000100000fd4 <__ZNSt3__114pointer_traitsIPKcE10pointer_toB8ne190102ERS1_>:
+100000fd4: d10043ff    	sub	sp, sp, #0x10
+100000fd8: f90007e0    	str	x0, [sp, #0x8]
+100000fdc: f94007e0    	ldr	x0, [sp, #0x8]
+100000fe0: 910043ff    	add	sp, sp, #0x10
+100000fe4: d65f03c0    	ret
+
+0000000100000fe8 <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC2B8ne190102ERNS_13basic_ostreamIcS2_EE>:
+100000fe8: d100c3ff    	sub	sp, sp, #0x30
+100000fec: a9027bfd    	stp	x29, x30, [sp, #0x20]
+100000ff0: 910083fd    	add	x29, sp, #0x20
+100000ff4: f81f83a0    	stur	x0, [x29, #-0x8]
+100000ff8: f9000be1    	str	x1, [sp, #0x10]
+100000ffc: f85f83a8    	ldur	x8, [x29, #-0x8]
+100001000: f90003e8    	str	x8, [sp]
+100001004: f9400be8    	ldr	x8, [sp, #0x10]
+100001008: f9400109    	ldr	x9, [x8]
+10000100c: f85e8129    	ldur	x9, [x9, #-0x18]
+100001010: 8b090100    	add	x0, x8, x9
+100001014: 9400000a    	bl	0x10000103c <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5rdbufB8ne190102Ev>
+100001018: f90007e0    	str	x0, [sp, #0x8]
+10000101c: 14000001    	b	0x100001020 <__ZNSt3__119ostreambuf_iteratorIcNS_11char_traitsIcEEEC2B8ne190102ERNS_13basic_ostreamIcS2_EE+0x38>
+100001020: f94003e0    	ldr	x0, [sp]
+100001024: f94007e8    	ldr	x8, [sp, #0x8]
+100001028: f9000008    	str	x8, [x0]
+10000102c: a9427bfd    	ldp	x29, x30, [sp, #0x20]
+100001030: 9100c3ff    	add	sp, sp, #0x30
+100001034: d65f03c0    	ret
+100001038: 97ffff10    	bl	0x100000c78 <___clang_call_terminate>
+
+000000010000103c <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5rdbufB8ne190102Ev>:
+10000103c: d10083ff    	sub	sp, sp, #0x20
+100001040: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100001044: 910043fd    	add	x29, sp, #0x10
+100001048: f90007e0    	str	x0, [sp, #0x8]
+10000104c: f94007e0    	ldr	x0, [sp, #0x8]
+100001050: 94000004    	bl	0x100001060 <__ZNKSt3__18ios_base5rdbufB8ne190102Ev>
+100001054: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100001058: 910083ff    	add	sp, sp, #0x20
+10000105c: d65f03c0    	ret
+
+0000000100001060 <__ZNKSt3__18ios_base5rdbufB8ne190102Ev>:
+100001060: d10043ff    	sub	sp, sp, #0x10
+100001064: f90007e0    	str	x0, [sp, #0x8]
+100001068: f94007e8    	ldr	x8, [sp, #0x8]
+10000106c: f9401500    	ldr	x0, [x8, #0x28]
+100001070: 910043ff    	add	sp, sp, #0x10
+100001074: d65f03c0    	ret
+
+0000000100001078 <__ZNKSt3__118_SentinelValueFillINS_11char_traitsIcEEE8__is_setB8ne190102Ev>:
+100001078: d10083ff    	sub	sp, sp, #0x20
+10000107c: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100001080: 910043fd    	add	x29, sp, #0x10
+100001084: f90007e0    	str	x0, [sp, #0x8]
+100001088: f94007e8    	ldr	x8, [sp, #0x8]
+10000108c: b9400108    	ldr	w8, [x8]
+100001090: b90007e8    	str	w8, [sp, #0x4]
+100001094: 94000035    	bl	0x100001168 <__ZNSt3__111char_traitsIcE3eofB8ne190102Ev>
+100001098: b94007e8    	ldr	w8, [sp, #0x4]
+10000109c: 6b000108    	subs	w8, w8, w0
+1000010a0: 1a9f07e0    	cset	w0, ne
+1000010a4: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1000010a8: 910083ff    	add	sp, sp, #0x20
+1000010ac: d65f03c0    	ret
+
+00000001000010b0 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5widenB8ne190102Ec>:
+1000010b0: d10143ff    	sub	sp, sp, #0x50
+1000010b4: a9047bfd    	stp	x29, x30, [sp, #0x40]
+1000010b8: 910103fd    	add	x29, sp, #0x40
+1000010bc: f81f83a0    	stur	x0, [x29, #-0x8]
+1000010c0: 381f73a1    	sturb	w1, [x29, #-0x9]
+1000010c4: f85f83a0    	ldur	x0, [x29, #-0x8]
+1000010c8: d10063a8    	sub	x8, x29, #0x18
+1000010cc: f90007e8    	str	x8, [sp, #0x8]
+1000010d0: 9400005c    	bl	0x100001240 <_strlen+0x100001240>
+1000010d4: f94007e0    	ldr	x0, [sp, #0x8]
+1000010d8: 94000026    	bl	0x100001170 <__ZNSt3__19use_facetB8ne190102INS_5ctypeIcEEEERKT_RKNS_6localeE>
+1000010dc: f9000be0    	str	x0, [sp, #0x10]
+1000010e0: 14000001    	b	0x1000010e4 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5widenB8ne190102Ec+0x34>
+1000010e4: f9400be0    	ldr	x0, [sp, #0x10]
+1000010e8: 38df73a1    	ldursb	w1, [x29, #-0x9]
+1000010ec: 9400002c    	bl	0x10000119c <__ZNKSt3__15ctypeIcE5widenB8ne190102Ec>
+1000010f0: b90007e0    	str	w0, [sp, #0x4]
+1000010f4: 14000001    	b	0x1000010f8 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5widenB8ne190102Ec+0x48>
+1000010f8: d10063a0    	sub	x0, x29, #0x18
+1000010fc: 94000069    	bl	0x1000012a0 <_strlen+0x1000012a0>
+100001100: b94007e0    	ldr	w0, [sp, #0x4]
+100001104: a9447bfd    	ldp	x29, x30, [sp, #0x40]
+100001108: 910143ff    	add	sp, sp, #0x50
+10000110c: d65f03c0    	ret
+100001110: f90013e0    	str	x0, [sp, #0x20]
+100001114: aa0103e8    	mov	x8, x1
+100001118: b9001fe8    	str	w8, [sp, #0x1c]
+10000111c: d10063a0    	sub	x0, x29, #0x18
+100001120: 94000060    	bl	0x1000012a0 <_strlen+0x1000012a0>
+100001124: 14000001    	b	0x100001128 <__ZNKSt3__19basic_iosIcNS_11char_traitsIcEEE5widenB8ne190102Ec+0x78>
+100001128: f94013e0    	ldr	x0, [sp, #0x20]
+10000112c: 9400003f    	bl	0x100001228 <_strlen+0x100001228>
+
+0000000100001130 <__ZNSt3__118_SentinelValueFillINS_11char_traitsIcEEEaSB8ne190102Ei>:
+100001130: d10043ff    	sub	sp, sp, #0x10
+100001134: f90007e0    	str	x0, [sp, #0x8]
+100001138: b90007e1    	str	w1, [sp, #0x4]
+10000113c: f94007e0    	ldr	x0, [sp, #0x8]
+100001140: b94007e8    	ldr	w8, [sp, #0x4]
+100001144: b9000008    	str	w8, [x0]
+100001148: 910043ff    	add	sp, sp, #0x10
+10000114c: d65f03c0    	ret
+
+0000000100001150 <__ZNKSt3__118_SentinelValueFillINS_11char_traitsIcEEE5__getB8ne190102Ev>:
+100001150: d10043ff    	sub	sp, sp, #0x10
+100001154: f90007e0    	str	x0, [sp, #0x8]
+100001158: f94007e8    	ldr	x8, [sp, #0x8]
+10000115c: b9400100    	ldr	w0, [x8]
+100001160: 910043ff    	add	sp, sp, #0x10
+100001164: d65f03c0    	ret
+
+0000000100001168 <__ZNSt3__111char_traitsIcE3eofB8ne190102Ev>:
+100001168: 12800000    	mov	w0, #-0x1               ; =-1
+10000116c: d65f03c0    	ret
+
+0000000100001170 <__ZNSt3__19use_facetB8ne190102INS_5ctypeIcEEEERKT_RKNS_6localeE>:
+100001170: d10083ff    	sub	sp, sp, #0x20
+100001174: a9017bfd    	stp	x29, x30, [sp, #0x10]
+100001178: 910043fd    	add	x29, sp, #0x10
+10000117c: f90007e0    	str	x0, [sp, #0x8]
+100001180: f94007e0    	ldr	x0, [sp, #0x8]
+100001184: f0000001    	adrp	x1, 0x100004000 <_strlen+0x100004000>
+100001188: f9402c21    	ldr	x1, [x1, #0x58]
+10000118c: 9400002a    	bl	0x100001234 <_strlen+0x100001234>
+100001190: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100001194: 910083ff    	add	sp, sp, #0x20
+100001198: d65f03c0    	ret
+
+000000010000119c <__ZNKSt3__15ctypeIcE5widenB8ne190102Ec>:
+10000119c: d10083ff    	sub	sp, sp, #0x20
+1000011a0: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1000011a4: 910043fd    	add	x29, sp, #0x10
+1000011a8: f90007e0    	str	x0, [sp, #0x8]
+1000011ac: 39001fe1    	strb	w1, [sp, #0x7]
+1000011b0: f94007e0    	ldr	x0, [sp, #0x8]
+1000011b4: 39c01fe1    	ldrsb	w1, [sp, #0x7]
+1000011b8: f9400008    	ldr	x8, [x0]
+1000011bc: f9401d08    	ldr	x8, [x8, #0x38]
+1000011c0: d63f0100    	blr	x8
+1000011c4: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1000011c8: 910083ff    	add	sp, sp, #0x20
+1000011cc: d65f03c0    	ret
+
+00000001000011d0 <__ZNSt3__18ios_base8setstateB8ne190102Ej>:
+1000011d0: d10083ff    	sub	sp, sp, #0x20
+1000011d4: a9017bfd    	stp	x29, x30, [sp, #0x10]
+1000011d8: 910043fd    	add	x29, sp, #0x10
+1000011dc: f90007e0    	str	x0, [sp, #0x8]
+1000011e0: b90007e1    	str	w1, [sp, #0x4]
+1000011e4: f94007e0    	ldr	x0, [sp, #0x8]
+1000011e8: b9402008    	ldr	w8, [x0, #0x20]
+1000011ec: b94007e9    	ldr	w9, [sp, #0x4]
+1000011f0: 2a090101    	orr	w1, w8, w9
+1000011f4: 94000031    	bl	0x1000012b8 <_strlen+0x1000012b8>
+1000011f8: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+1000011fc: 910083ff    	add	sp, sp, #0x20
+100001200: d65f03c0    	ret
+
+0000000100001204 <__ZNSt3__118__constexpr_strlenB8ne190102IcEEmPKT_>:
+100001204: d10083ff    	sub	sp, sp, #0x20
+100001208: a9017bfd    	stp	x29, x30, [sp, #0x10]
+10000120c: 910043fd    	add	x29, sp, #0x10
+100001210: f90007e0    	str	x0, [sp, #0x8]
+100001214: f94007e0    	ldr	x0, [sp, #0x8]
+100001218: 94000034    	bl	0x1000012e8 <_strlen+0x1000012e8>
+10000121c: a9417bfd    	ldp	x29, x30, [sp, #0x10]
+100001220: 910083ff    	add	sp, sp, #0x20
+100001224: d65f03c0    	ret
+
+Disassembly of section __TEXT,__stubs:
+
+0000000100001228 <__stubs>:
+100001228: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+10000122c: f9404e10    	ldr	x16, [x16, #0x98]
+100001230: d61f0200    	br	x16
+100001234: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+100001238: f9400210    	ldr	x16, [x16]
+10000123c: d61f0200    	br	x16
+100001240: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+100001244: f9400610    	ldr	x16, [x16, #0x8]
+100001248: d61f0200    	br	x16
+10000124c: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+100001250: f9400a10    	ldr	x16, [x16, #0x10]
+100001254: d61f0200    	br	x16
+100001258: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+10000125c: f9400e10    	ldr	x16, [x16, #0x18]
+100001260: d61f0200    	br	x16
+100001264: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+100001268: f9401210    	ldr	x16, [x16, #0x20]
+10000126c: d61f0200    	br	x16
+100001270: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+100001274: f9401610    	ldr	x16, [x16, #0x28]
+100001278: d61f0200    	br	x16
+10000127c: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+100001280: f9401a10    	ldr	x16, [x16, #0x30]
+100001284: d61f0200    	br	x16
+100001288: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+10000128c: f9401e10    	ldr	x16, [x16, #0x38]
+100001290: d61f0200    	br	x16
+100001294: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+100001298: f9402210    	ldr	x16, [x16, #0x40]
+10000129c: d61f0200    	br	x16
+1000012a0: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+1000012a4: f9403210    	ldr	x16, [x16, #0x60]
+1000012a8: d61f0200    	br	x16
+1000012ac: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+1000012b0: f9403610    	ldr	x16, [x16, #0x68]
+1000012b4: d61f0200    	br	x16
+1000012b8: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+1000012bc: f9403a10    	ldr	x16, [x16, #0x70]
+1000012c0: d61f0200    	br	x16
+1000012c4: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+1000012c8: f9403e10    	ldr	x16, [x16, #0x78]
+1000012cc: d61f0200    	br	x16
+1000012d0: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+1000012d4: f9404210    	ldr	x16, [x16, #0x80]
+1000012d8: d61f0200    	br	x16
+1000012dc: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+1000012e0: f9404610    	ldr	x16, [x16, #0x88]
+1000012e4: d61f0200    	br	x16
+1000012e8: f0000010    	adrp	x16, 0x100004000 <_strlen+0x100004000>
+1000012ec: f9405210    	ldr	x16, [x16, #0xa0]
+1000012f0: d61f0200    	br	x16
