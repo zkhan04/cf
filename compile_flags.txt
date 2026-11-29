@@ -1,3 +1,7 @@
 -std=c++23
 -I/usr/include
 -Wall
+-Wextra
+-Wshadow
+-pedantic
+-Wno-keyword-macro

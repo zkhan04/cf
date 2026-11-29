@@ -1,18 +1,31 @@
 CXX = g++
 
-CXXFLAGS = -Wall -Wextra -pedantic -std=c++23 -O2
+WARNINGS = -Wall -Wextra -Wshadow -pedantic -Wno-keyword-macro
+CXXFLAGS = $(WARNINGS) -std=c++23 -O2
+DEBUGFLAGS = $(WARNINGS) -std=c++23 -g -O1 \
+	-fsanitize=address,undefined -fno-omit-frame-pointer \
+	-D_LIBCPP_HARDENING_MODE=_LIBCPP_HARDENING_MODE_DEBUG
 
-SRC = x.cpp
+# Usage:
+#   make 1138f       -> optimized build of 1138f.cpp into ./1138f
+#   make 1138f-dbg   -> sanitizer/bounds-checked build into ./1138f-dbg
 
-TARGET = x
+%: %.cpp
+	$(CXX) $(CXXFLAGS) $< -o $@
 
-all: $(TARGET)
+%-dbg: %.cpp
+	$(CXX) $(DEBUGFLAGS) $< -o $@
 
-$(TARGET): $(SRC)
-	$(CXX) $(CXXFLAGS) $(SRC) -o $(TARGET)
+.PHONY: clean cleanall
 
 clean:
-	rm -f $(TARGET)
+	rm -f *-dbg
+	rm -rf *-dbg.dSYM
 
-cleanall:
-	find . -maxdepth 1 -type f ! \( -name "*.cpp" -o -name "Makefile" -o -name ".gitignore" -o -name "README.md" \) -delete
+# Deletes only compiled binaries: for each foo.cpp, removes foo and foo-dbg
+# (plus any .dSYM debug-symbol folders). Nothing else is touched.
+BINARIES = $(patsubst %.cpp,%,$(wildcard *.cpp))
+
+cleanall: clean
+	rm -f $(BINARIES)
+	rm -rf $(addsuffix .dSYM,$(BINARIES))
