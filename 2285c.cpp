@@ -48,6 +48,10 @@ template <Addable T> T add(T a, T b) { return a + b; }
 #define read_ugraph(name, n) read_graph(name, n, false)
 #define read_dgraph(name, n) read_graph(name, n, true)
 
+// CONSTANTS
+
+const int e97 = 1000000007;
+
 // HIGHER ORDER FUNCTIONS
 template <typename TI, typename TO, typename Func>
   requires invocable<Func, TI> && same_as<invoke_result_t<Func, TI>, TO>
@@ -105,7 +109,45 @@ template <typename TI> void print_vec(vector<TI> &vec) {
   cout << endl;
 }
 
-void solve() {}
+int exp(int x, int n, int mod) {
+  int bp = x;
+  int res = 1;
+  while (n > 0) {
+    if (n & 1)
+      res = (res * bp) % mod;
+    n >>= 1;
+    bp = (bp * bp) % mod;
+  }
+
+  return res;
+}
+
+void solve() {
+  int n;
+  cin >> n;
+  read_vector(int, a, n);
+
+  sort(a.begin(), a.end(), [](int a, int b) { return a > b; });
+
+  int res = 1;
+
+  for (int i = 0; i < n; i++) {
+    if (i == n - 1 || a[i] != a[i + 1]) {
+      res += exp(a[i] - 1, i + 1, e97);
+      res %= e97;
+    } else {
+      break;
+    }
+  }
+
+  cout << res << endl;
+
+  // for(int i = 0; i < n; i++) {
+  // if (i == n - 1 || a[i] == a[i+1]) {
+
+  //}
+  //}
+}
 
 int32_t main() {
   int t;

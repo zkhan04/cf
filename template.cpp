@@ -17,6 +17,10 @@ concept Addable = requires(T a) { a + a; };
 // OPERATORS
 template <Addable T> T add(T a, T b) { return a + b; }
 
+// CONSTANTS
+
+const int e97 = 1000000007;
+
 // MACROS
 #define ll long long
 #define int ll
@@ -104,6 +108,19 @@ template <typename TI> void print_vec(vector<TI> &vec) {
   ll sz = vec.size();
   forn(i, sz) { cout << vec[i] << " "; }
   cout << endl;
+}
+
+int exp(int x, int n, int mod) {
+  int bp = x;
+  int res = 1;
+  while (n > 0) {
+    if (n & 1)
+      res = (res * bp) % mod;
+    n >>= 1;
+    bp = (bp * bp) % mod;
+  }
+
+  return res;
 }
 
 void solve() {}
