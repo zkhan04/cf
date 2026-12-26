@@ -4,6 +4,7 @@
 #include <functional>
 #include <iostream>
 #include <limits>
+#include <map>
 #include <queue>
 #include <type_traits>
 #include <unordered_map>
@@ -53,10 +54,16 @@ const int e97 = 1000000007;
 #define read_ugraph(name, n) read_graph(name, n, false)
 #define read_dgraph(name, n) read_graph(name, n, true)
 
+// minheap and maxheap so i dont get tripped up by default pqueue behavior again
+// :/
+template <typename T> using min_heap = priority_queue<T, vector<T>, greater<T>>;
+
+template <typename T> using max_heap = priority_queue<T, vector<T>, less<T>>;
+
 // HIGHER ORDER FUNCTIONS
 template <typename TI, typename TO, typename Func>
   requires invocable<Func, TI> && same_as<invoke_result_t<Func, TI>, TO>
-vector<TO> map(const vector<TI> &vec, Func f) {
+vector<TO> map_vec(const vector<TI> &vec, Func f) {
   ll sz = vec.size();
   vector<TO> vec_out(sz);
   forn(i, sz) { vec_out[i] = f(vec[i]); }
@@ -66,7 +73,7 @@ vector<TO> map(const vector<TI> &vec, Func f) {
 
 template <typename TI, typename Func>
   requires invocable<Func, TI> && same_as<invoke_result_t<Func, TI>, TI>
-void map_inplace(vector<TI> &vec, Func f) {
+void map_vec_inplace(vector<TI> &vec, Func f) {
   ll sz = vec.size();
   forn(i, sz) { vec[i] = f(vec[i]); }
 }
@@ -122,6 +129,8 @@ int exp(int x, int n, int mod) {
 
   return res;
 }
+
+int bit(int p) { return 1ll << p; }
 
 void solve() {}
 
