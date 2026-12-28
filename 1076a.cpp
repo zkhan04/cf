@@ -7,6 +7,8 @@ using namespace std;
 #define YES cout << "yes" << endl
 
 void solve() {
+    int a; cin >> a;
+
     int n, s, x; cin >> n >> s >> x;
 
     int sum = 0;

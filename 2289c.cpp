@@ -1,5 +1,6 @@
 #include <algorithm>
 #include <climits>
+#include <cmath>
 #include <concepts>
 #include <functional>
 #include <iostream>
@@ -109,59 +110,61 @@ template <typename TI> void print_vec(vector<TI> &vec) {
 void solve() {
   int n;
   cin >> n;
-  read_vector(int, p, n);
+
+  read_vector(int, a, n);
 
   vector<int> pos(n + 1);
+  vector<int> stack;
+  vector<int> min_l(n + 1);
+  vector<int> min_r(n + 1);
 
   for (int i = 0; i < n; i++) {
-    pos[p[i]] = i;
+    pos[a[i]] = i;
   }
 
-  vector<int> min_l(n), min_r(n);
+  forn(i, n) {
+    while (!stack.empty()) {
+      if (a[i] > stack.back()) {
+        min_l[a[i]] = pos[stack.back()];
+        stack.push_back(a[i]);
+        break;
+      } else {
+        stack.pop_back();
+      }
+    }
 
-  int mn = 300000;
-  for (int i = 0; i < n; i++) {
-    mn = min(mn, p[i]);
-    min_l[i] = mn;
+    if (stack.empty()) {
+      stack.push_back(a[i]);
+      min_l[a[i]] = -1;
+    }
   }
 
-  mn = 300000;
+  stack.clear();
+
   for (int i = n - 1; i >= 0; i--) {
-    mn = min(mn, p[i]);
-    min_r[i] = mn;
+    while (!stack.empty()) {
+      if (a[i] > stack.back()) {
+        min_r[a[i]] = pos[stack.back()];
+        stack.push_back(a[i]);
+        break;
+      } else {
+        stack.pop_back();
+      }
+    }
+
+    if (stack.empty()) {
+      stack.push_back(a[i]);
+      min_r[a[i]] = n;
+    }
   }
 
   int res = 0;
 
-  for (int i = 1; i < n; i++) {
-    int idx = pos[i];
-    int ml, mr, pl, pr, le;
-    if (idx == 0) {
-      pl = -1;
-    } else {
-      ml = min_l[idx - 1];
-      if (i <= ml) {
-        pl = -1;
-      } else {
-        pl = pos[ml];
-      }
-    }
+  for (int pi = 1; pi <= n; pi++) {
+    int idx = pos[pi];
 
-    if (idx == n - 1) {
-      pr = n;
-    } else {
-      mr = min_r[idx + 1];
-      if (i <= mr) {
-        pr = n;
-      } else {
-        pr = pos[mr];
-      }
-    }
-
-    le = (pr - pl - 1);
-
-    if (pr - idx == 1 || idx - pl == 1) {
-      res += le;
+    if (idx - min_l[pi] == 1 || min_r[pi] - idx == 1) {
+      res += min_r[pi] - min_l[pi] - 1;
     } else {
       res += 2;
     }
